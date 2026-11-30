@@ -1,15 +1,25 @@
 {
-  "generatedAt": "2026-11-29T22:52:47.268Z",
+  "generatedAt": "2026-11-30T03:58:09.272Z",
   "videos": [
     {
-      "bvid": "BV1xj1MzYEBm",
-      "title": "一记流星划过北伦敦的夜空💫B席历史对阵阿森纳轰出世界波",
+      "bvid": "BV1Fs1SzuEqo",
+      "title": "城民饭点 | 曼城客场2-2阿森纳集锦：哈兰德、恩佐建功，我城客场2-2战平枪手",
       "author": "曼城足球俱乐部",
       "creator": "official",
-      "pic": "https://i1.hdslb.com/bfs/archive/72e511df2696c675911644e56a7dd18a49c05eb3.jpg",
-      "duration": "0:18",
-      "pubdate": 1795853836,
-      "play": 8959
+      "pic": "https://i2.hdslb.com/bfs/archive/6eb1645430936243a8cf2e94b02bf778464db197.jpg",
+      "duration": "9:42",
+      "pubdate": 1796009931,
+      "play": 2417
+    },
+    {
+      "bvid": "BV1Nu1mzrEW7",
+      "title": "利物浦战平曼城也战平，只有曼联的比赛才能分出胜负！",
+      "author": "战术睡衣",
+      "creator": "pajama",
+      "pic": "https://i1.hdslb.com/bfs/archive/94492a5cafe61ee4cfaa0ceff2720d7ff5f52d09.jpg",
+      "duration": "15:22",
+      "pubdate": 1795995595,
+      "play": 49594
     },
     {
       "bvid": "BV1Gr1KzBEGd",
@@ -19,7 +29,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/d9967f7ce3d547b9279b2310e7a747019f04c891.jpg",
       "duration": "0:25",
       "pubdate": 1795837869,
-      "play": 20817
+      "play": 21626
     },
     {
       "bvid": "BV1aZ1AzFEt7",
@@ -29,17 +39,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/3ececf8f3b338ce0f92324466454bef55b2f1ad2.jpg",
       "duration": "3:35",
       "pubdate": 1795832450,
-      "play": 1603
-    },
-    {
-      "bvid": "BV1otyrzgEAN",
-      "title": "曼城2-2艰难逼平拿波里！顶级大厨猪大帅！",
-      "author": "牛奶MiIk",
-      "creator": "milk",
-      "pic": "https://i1.hdslb.com/bfs/archive/3b069a8d6e08b36e3029676899720085da002ff4.jpg",
-      "duration": "9:35",
-      "pubdate": 1795618282,
-      "play": 3296
+      "play": 1614
     },
     {
       "bvid": "BV1dgykzrEjh",
@@ -49,7 +49,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/376fe1f8521789ca6a6934960801d48336924464.jpg",
       "duration": "5:12",
       "pubdate": 1795610596,
-      "play": 1295
+      "play": 1296
     },
     {
       "bvid": "BV14HyBzmE9E",
@@ -59,27 +59,17 @@
       "pic": "https://i2.hdslb.com/bfs/archive/fa74aa4d32edcf9485614a117d5ef40cbeaae594.jpg",
       "duration": "10:51",
       "pubdate": 1795586706,
-      "play": 3492
+      "play": 3535
     },
     {
-      "bvid": "BV16AyHzdE9q",
-      "title": "曼城主场1:1艰难逼平富勒姆！马雷斯卡？猪雷斯卡！",
-      "author": "牛奶MiIk",
-      "creator": "milk",
-      "pic": "https://i1.hdslb.com/bfs/archive/df5da0ecc4daff37ab176218a7b82a83eb86a639.jpg",
-      "duration": "10:32",
-      "pubdate": 1795423168,
-      "play": 8044
-    },
-    {
-      "bvid": "BV1f71ZY1E3a",
-      "title": "曼城vs富勒姆｜带娃和看球不可兼得｜科瓦契奇梅开二度｜多库世界波｜瓜迪奥拉我们想让留下!｜小糖的带娃初体验",
+      "bvid": "BV1SQy3zGEnP",
+      "title": "曼城vs富勒姆｜我画地为牢，买菜｜哈兰德进球被吹｜安德森扳平比分",
       "author": "小糖姐姐呀",
       "creator": "sugar",
-      "pic": "https://i0.hdslb.com/bfs/archive/b7b9055fc5e4826b23a4019fbbe3f68589979e70.jpg",
-      "duration": "8:24",
-      "pubdate": 1728169678,
-      "play": 32403
+      "pic": "https://i2.hdslb.com/bfs/archive/7758035056eaa0538b1648c3f0945f187930ac5b.jpg",
+      "duration": "7:17",
+      "pubdate": 1795314487,
+      "play": 3730
     }
   ]
 }
