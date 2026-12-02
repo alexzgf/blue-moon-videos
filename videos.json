@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-01T05:53:47.944Z",
+  "generatedAt": "2026-12-02T01:37:29.986Z",
   "videos": [
+    {
+      "bvid": "BV1TB1aziEmC",
+      "title": "独特晕染，并肩同行——曼城2026/27赛季特别球衣正式发布！",
+      "author": "曼城足球俱乐部",
+      "creator": "official",
+      "pic": "https://i1.hdslb.com/bfs/archive/cff6f6b4a965af785136d6facc49dcbf268d9c5a.jpg",
+      "duration": "1:0",
+      "pubdate": 1796112261,
+      "play": 5369
+    },
     {
       "bvid": "BV1Ap1hzZEmo",
       "title": "曼城球迷远征酋长球场实录",
@@ -9,17 +19,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/20486d014df907a76ba00d6253b55ba5eafd872f.jpg",
       "duration": "2:55",
       "pubdate": 1796091023,
-      "play": 454
-    },
-    {
-      "bvid": "BV1vo1DzKEQJ",
-      "title": "你告诉我这是19岁！？",
-      "author": "曼城足球俱乐部",
-      "creator": "official",
-      "pic": "https://i0.hdslb.com/bfs/archive/5af9fa618a85fdedfd0eb57f8f2fe0ef7908d87f.jpg",
-      "duration": "0:50",
-      "pubdate": 1796024013,
-      "play": 11211
+      "play": 747
     },
     {
       "bvid": "BV1L91Uz8EAA",
@@ -29,7 +29,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/4771b48f9e71c87c5f294b851881498033b0b398.jpg",
       "duration": "6:46",
       "pubdate": 1796011319,
-      "play": 1769
+      "play": 1912
     },
     {
       "bvid": "BV1Fs1SzuEqo",
@@ -39,7 +39,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/6eb1645430936243a8cf2e94b02bf778464db197.jpg",
       "duration": "9:42",
       "pubdate": 1796009931,
-      "play": 17823
+      "play": 19075
     },
     {
       "bvid": "BV1Nu1mzrEW7",
@@ -49,7 +49,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/94492a5cafe61ee4cfaa0ceff2720d7ff5f52d09.jpg",
       "duration": "15:22",
       "pubdate": 1795995595,
-      "play": 116623
+      "play": 126916
     },
     {
       "bvid": "BV14HyBzmE9E",
@@ -59,7 +59,17 @@
       "pic": "https://i2.hdslb.com/bfs/archive/fa74aa4d32edcf9485614a117d5ef40cbeaae594.jpg",
       "duration": "10:51",
       "pubdate": 1795586706,
-      "play": 3683
+      "play": 3724
+    },
+    {
+      "bvid": "BV1f71ZY1E3a",
+      "title": "曼城vs富勒姆｜带娃和看球不可兼得｜科瓦契奇梅开二度｜多库世界波｜瓜迪奥拉我们想让留下!｜小糖的带娃初体验",
+      "author": "小糖姐姐呀",
+      "creator": "sugar",
+      "pic": "https://i0.hdslb.com/bfs/archive/b7b9055fc5e4826b23a4019fbbe3f68589979e70.jpg",
+      "duration": "8:24",
+      "pubdate": 1728169678,
+      "play": 32408
     }
   ]
 }
