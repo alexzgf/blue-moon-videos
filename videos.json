@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-04T19:43:04.927Z",
+  "generatedAt": "2026-12-05T02:06:36.066Z",
   "videos": [
+    {
+      "bvid": "BV1r1knznE4N",
+      "title": "在线发牌！恩佐对阵利兹联高光集锦奉上📹",
+      "author": "曼城足球俱乐部",
+      "creator": "official",
+      "pic": "https://i0.hdslb.com/bfs/archive/616157294a50e65b1faa7759f6a6c30aea466f46.jpg",
+      "duration": "0:36",
+      "pubdate": 1796357411,
+      "play": 23404
+    },
     {
       "bvid": "BV1YwkHzzEuk",
       "title": "曼城场边媒体席暗藏玄机",
@@ -9,17 +19,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/e4e838e378d47cad752bdd86310bcdbaebc6c1e0.jpg",
       "duration": "0:36",
       "pubdate": 1796350471,
-      "play": 771
-    },
-    {
-      "bvid": "BV1KjkyzbECW",
-      "title": "🩵当中国太阳回家，他会有什么想说的？",
-      "author": "曼城足球俱乐部",
-      "creator": "official",
-      "pic": "https://i1.hdslb.com/bfs/archive/f36a92599e92c714b883bd4a120ee4b6a58c87eb.jpg",
-      "duration": "5:9",
-      "pubdate": 1796296629,
-      "play": 21890
+      "play": 803
     },
     {
       "bvid": "BV1evk6zfEwq",
@@ -29,17 +29,37 @@
       "pic": "https://i1.hdslb.com/bfs/archive/1c3c2e11e1cfe7a08ecaa26701985b98bc9917e2.jpg",
       "duration": "8:16",
       "pubdate": 1796269200,
-      "play": 35657
+      "play": 36020
     },
     {
-      "bvid": "BV1Ap1hzZEmo",
-      "title": "曼城球迷远征酋长球场实录",
+      "bvid": "BV1Nu1mzrEW7",
+      "title": "利物浦战平曼城也战平，只有曼联的比赛才能分出胜负！",
+      "author": "战术睡衣",
+      "creator": "pajama",
+      "pic": "https://i1.hdslb.com/bfs/archive/94492a5cafe61ee4cfaa0ceff2720d7ff5f52d09.jpg",
+      "duration": "15:22",
+      "pubdate": 1795995595,
+      "play": 140229
+    },
+    {
+      "bvid": "BV1aZ1AzFEt7",
+      "title": "曼城新球迷商店！哈兰德亲签都能买到！",
       "author": "缪可言Sean",
       "creator": "miao",
-      "pic": "https://i2.hdslb.com/bfs/archive/20486d014df907a76ba00d6253b55ba5eafd872f.jpg",
-      "duration": "2:55",
-      "pubdate": 1796091023,
-      "play": 989
+      "pic": "https://i2.hdslb.com/bfs/archive/3ececf8f3b338ce0f92324466454bef55b2f1ad2.jpg",
+      "duration": "3:35",
+      "pubdate": 1795832450,
+      "play": 1752
+    },
+    {
+      "bvid": "BV1f71ZY1E3a",
+      "title": "曼城vs富勒姆｜带娃和看球不可兼得｜科瓦契奇梅开二度｜多库世界波｜瓜迪奥拉我们想让留下!｜小糖的带娃初体验",
+      "author": "小糖姐姐呀",
+      "creator": "sugar",
+      "pic": "https://i0.hdslb.com/bfs/archive/b7b9055fc5e4826b23a4019fbbe3f68589979e70.jpg",
+      "duration": "8:24",
+      "pubdate": 1728169678,
+      "play": 32422
     }
   ]
 }
