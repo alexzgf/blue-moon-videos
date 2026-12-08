@@ -1,15 +1,25 @@
 {
-  "generatedAt": "2026-12-08T05:18:47.323Z",
+  "generatedAt": "2026-12-08T16:58:00.112Z",
   "videos": [
     {
-      "bvid": "BV1Jxk9zVEXN",
-      "title": "进攻无解，防守端哈宝也会永远投入",
+      "bvid": "BV1KZkdzFERc",
+      "title": "多库在模仿自己的大赛中获得第二名",
       "author": "曼城足球俱乐部",
       "creator": "official",
-      "pic": "https://i0.hdslb.com/bfs/archive/10136621af26d5b13a64857a7732d1123a3b61f3.jpg",
+      "pic": "https://i2.hdslb.com/bfs/archive/10bcdd25a3a6369721d3496c4558616f9e71712e.jpg",
       "duration": "0:14",
-      "pubdate": 1796658584,
-      "play": 5015
+      "pubdate": 1796699838,
+      "play": 18409
+    },
+    {
+      "bvid": "BV1zgkRzVETE",
+      "title": "曼城1-1小蜜蜂！昏招频出！嗨二兄弟！",
+      "author": "牛奶MiIk",
+      "creator": "milk",
+      "pic": "https://i1.hdslb.com/bfs/archive/2d9208bab2d994ac8ed2a67b580a42f61576014e.jpg",
+      "duration": "8:56",
+      "pubdate": 1796655783,
+      "play": 2887
     },
     {
       "bvid": "BV1k5kSzNELE",
@@ -19,7 +29,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/a1e6bebd056e959dcdf60c94a71c2818af7c2df1.jpg",
       "duration": "2:43",
       "pubdate": 1796606509,
-      "play": 3423
+      "play": 3707
     },
     {
       "bvid": "BV1hDCTzeENs",
@@ -29,7 +39,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/bfe54b5b37239b8231e77dafb2578d6558eec3d4.jpg",
       "duration": "8:16",
       "pubdate": 1796528391,
-      "play": 11160
+      "play": 11470
     },
     {
       "bvid": "BV17vCTzyEtp",
@@ -39,7 +49,17 @@
       "pic": "https://i0.hdslb.com/bfs/archive/ee2190e8a311b6b0e0a691c6e00ce74a9091e726.jpg",
       "duration": "6:38",
       "pubdate": 1796527958,
-      "play": 990
+      "play": 992
+    },
+    {
+      "bvid": "BV1PBLS6sEva",
+      "title": "曼城1-1伯恩茅斯！光头离队全员梦游！牢哈孤身绝对领袖！",
+      "author": "牛奶MiIk",
+      "creator": "milk",
+      "pic": "https://i2.hdslb.com/bfs/archive/daf39fb2ca08dd93c3211fc347e015241b654185.jpg",
+      "duration": "8:50",
+      "pubdate": 1779293131,
+      "play": 46230
     },
     {
       "bvid": "BV1f71ZY1E3a",
@@ -49,7 +69,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/b7b9055fc5e4826b23a4019fbbe3f68589979e70.jpg",
       "duration": "8:24",
       "pubdate": 1728169678,
-      "play": 32426
+      "play": 32431
     }
   ]
 }
