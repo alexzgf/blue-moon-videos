@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:06:55.718Z",
+  "generatedAt": "2026-12-14T14:00:44.286Z",
   "videos": [
     {
       "bvid": "BV1uFCyzPE1t",
@@ -9,7 +9,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/6910e5c6d0de0efc18ab98560924e771f689d439.jpg",
       "duration": "12:26",
       "pubdate": 1797160021,
-      "play": 3829
+      "play": 5046
     },
     {
       "bvid": "BV1haCkzYELR",
@@ -19,7 +19,27 @@
       "pic": "https://i2.hdslb.com/bfs/archive/5fb42f59a59b5ad2ed67d8f10b57f970efca8c03.jpg",
       "duration": "6:44",
       "pubdate": 1797138088,
-      "play": 774
+      "play": 880
+    },
+    {
+      "bvid": "BV1VtCkzTExK",
+      "title": "安德森：都让让，别挡路，着急去助攻",
+      "author": "曼城足球俱乐部",
+      "creator": "official",
+      "pic": "https://i2.hdslb.com/bfs/archive/2cc1ae4afa9f74ba1f1ec560bad10b50559f6a6d.jpg",
+      "duration": "0:22",
+      "pubdate": 1797138036,
+      "play": 24258
+    },
+    {
+      "bvid": "BV1wYCCzQE7X",
+      "title": "【比赛集锦】英超第15轮，哈兰德和恩迪亚耶建功，安德森和多库送助攻，我城3-3战平切尔西",
+      "author": "曼城足球俱乐部",
+      "creator": "official",
+      "pic": "https://i1.hdslb.com/bfs/archive/0f1dc0a3816e5e3462b99ebf753e07795f9a4d63.jpg",
+      "duration": "9:43",
+      "pubdate": 1797131962,
+      "play": 5977
     },
     {
       "bvid": "BV14tyMzwEP7",
@@ -29,17 +49,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/5beadf03b0d632cad7bbe72eb0cbee5af2e5a437.jpg",
       "duration": "14:7",
       "pubdate": 1797118099,
-      "play": 60928
-    },
-    {
-      "bvid": "BV13FyuzgENN",
-      "title": "睡衣哥解说曼城3:3切尔西，看爽了！两边对战，看谁的后防线送得多。安德森超神发挥,科尔维尔独进两球",
-      "author": "战术睡衣讲方言",
-      "creator": "pajama",
-      "pic": "https://i1.hdslb.com/bfs/archive/58e3ef4b0352ba42b5452597bd5798d2c4eba0b0.jpg",
-      "duration": "9:52",
-      "pubdate": 1797112495,
-      "play": 5963
+      "play": 67027
     },
     {
       "bvid": "BV18ACvzgE5Z",
@@ -49,37 +59,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/d5e96576dad5fc55d3f9dc177b0cf40f646430a5.jpg",
       "duration": "13:11",
       "pubdate": 1796791597,
-      "play": 10421
-    },
-    {
-      "bvid": "BV1EBCazUEaa",
-      "title": "曼城客场1:2巴萨，战术体系输得彻底…",
-      "author": "缪可言Sean",
-      "creator": "miao",
-      "pic": "https://i1.hdslb.com/bfs/archive/b615cb57db41e21712228b944e0e1a0fb29cc9b5.jpg",
-      "duration": "4:35",
-      "pubdate": 1796777534,
-      "play": 3552
-    },
-    {
-      "bvid": "BV1vo1DzKEQJ",
-      "title": "你告诉我这是19岁！？",
-      "author": "曼城足球俱乐部",
-      "creator": "official",
-      "pic": "https://i0.hdslb.com/bfs/archive/5af9fa618a85fdedfd0eb57f8f2fe0ef7908d87f.jpg",
-      "duration": "0:50",
-      "pubdate": 1796024013,
-      "play": 19052
-    },
-    {
-      "bvid": "BV1c1tj6REy1",
-      "title": "【官宣】恩佐加盟曼城",
-      "author": "曼城足球俱乐部",
-      "creator": "official",
-      "pic": "https://i2.hdslb.com/bfs/archive/6092e567f1c03ef6b691d7e0a34653da3fe41416.jpg",
-      "duration": "0:55",
-      "pubdate": 1788303812,
-      "play": 580472
+      "play": 10522
     }
   ]
 }
