@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-14T14:00:44.286Z",
+  "generatedAt": "2026-12-15T11:22:18.769Z",
   "videos": [
+    {
+      "bvid": "BV1W6UNzcEfs",
+      "title": "全城最___！整活大师谢尔基最新力作！",
+      "author": "曼城足球俱乐部",
+      "creator": "official",
+      "pic": "https://i1.hdslb.com/bfs/archive/87f26360cbd9f7fb5a0a6a1c1c40e844b9d09df4.jpg",
+      "duration": "0:13",
+      "pubdate": 1797315775,
+      "play": 4146
+    },
+    {
+      "bvid": "BV1ohUPz7EXq",
+      "title": "曼城后防线动向：鲁本迪亚斯处境微妙",
+      "author": "缪可言Sean",
+      "creator": "miao",
+      "pic": "https://i0.hdslb.com/bfs/archive/e9a369054037f7b42e8c7b252438e258d3686c4c.jpg",
+      "duration": "5:53",
+      "pubdate": 1797294642,
+      "play": 2896
+    },
     {
       "bvid": "BV1uFCyzPE1t",
       "title": "曼城vs切尔西｜和畅姐合体啦｜戏剧性拉满｜VAR大战｜恩迪亚耶哈兰德建功｜贵宾区看球体验分享",
@@ -9,7 +29,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/6910e5c6d0de0efc18ab98560924e771f689d439.jpg",
       "duration": "12:26",
       "pubdate": 1797160021,
-      "play": 5046
+      "play": 5983
     },
     {
       "bvid": "BV1haCkzYELR",
@@ -19,17 +39,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/5fb42f59a59b5ad2ed67d8f10b57f970efca8c03.jpg",
       "duration": "6:44",
       "pubdate": 1797138088,
-      "play": 880
-    },
-    {
-      "bvid": "BV1VtCkzTExK",
-      "title": "安德森：都让让，别挡路，着急去助攻",
-      "author": "曼城足球俱乐部",
-      "creator": "official",
-      "pic": "https://i2.hdslb.com/bfs/archive/2cc1ae4afa9f74ba1f1ec560bad10b50559f6a6d.jpg",
-      "duration": "0:22",
-      "pubdate": 1797138036,
-      "play": 24258
+      "play": 920
     },
     {
       "bvid": "BV1wYCCzQE7X",
@@ -39,17 +49,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/0f1dc0a3816e5e3462b99ebf753e07795f9a4d63.jpg",
       "duration": "9:43",
       "pubdate": 1797131962,
-      "play": 5977
-    },
-    {
-      "bvid": "BV14tyMzwEP7",
-      "title": "利物浦平曼城切尔西也平，认真的防守和抽象的防守！",
-      "author": "战术睡衣",
-      "creator": "pajama",
-      "pic": "https://i2.hdslb.com/bfs/archive/5beadf03b0d632cad7bbe72eb0cbee5af2e5a437.jpg",
-      "duration": "14:7",
-      "pubdate": 1797118099,
-      "play": 67027
+      "play": 6354
     },
     {
       "bvid": "BV18ACvzgE5Z",
@@ -59,7 +59,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/d5e96576dad5fc55d3f9dc177b0cf40f646430a5.jpg",
       "duration": "13:11",
       "pubdate": 1796791597,
-      "play": 10522
+      "play": 10625
     }
   ]
 }
