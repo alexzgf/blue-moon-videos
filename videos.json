@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-15T11:22:18.769Z",
+  "generatedAt": "2026-12-16T05:09:09.359Z",
   "videos": [
+    {
+      "bvid": "BV1XummztEiP",
+      "title": "城民饭点 | 曼城5-0布拉德福德城集锦：谢尔基一射三助，奥赖利、刘易斯、艾特-努里建功，塞梅尼奥造乌龙，我城5球大胜晋级四强！",
+      "author": "曼城足球俱乐部",
+      "creator": "official",
+      "pic": "https://i0.hdslb.com/bfs/archive/41fde56e71c8f87775b65e80337ee1461a5a8169.jpg",
+      "duration": "8:16",
+      "pubdate": 1797392924,
+      "play": 3822
+    },
     {
       "bvid": "BV1W6UNzcEfs",
       "title": "全城最___！整活大师谢尔基最新力作！",
@@ -9,7 +19,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/87f26360cbd9f7fb5a0a6a1c1c40e844b9d09df4.jpg",
       "duration": "0:13",
       "pubdate": 1797315775,
-      "play": 4146
+      "play": 7113
     },
     {
       "bvid": "BV1ohUPz7EXq",
@@ -19,7 +29,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/e9a369054037f7b42e8c7b252438e258d3686c4c.jpg",
       "duration": "5:53",
       "pubdate": 1797294642,
-      "play": 2896
+      "play": 3463
     },
     {
       "bvid": "BV1uFCyzPE1t",
@@ -29,7 +39,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/6910e5c6d0de0efc18ab98560924e771f689d439.jpg",
       "duration": "12:26",
       "pubdate": 1797160021,
-      "play": 5983
+      "play": 6403
     },
     {
       "bvid": "BV1haCkzYELR",
@@ -39,17 +49,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/5fb42f59a59b5ad2ed67d8f10b57f970efca8c03.jpg",
       "duration": "6:44",
       "pubdate": 1797138088,
-      "play": 920
-    },
-    {
-      "bvid": "BV1wYCCzQE7X",
-      "title": "【比赛集锦】英超第15轮，哈兰德和恩迪亚耶建功，安德森和多库送助攻，我城3-3战平切尔西",
-      "author": "曼城足球俱乐部",
-      "creator": "official",
-      "pic": "https://i1.hdslb.com/bfs/archive/0f1dc0a3816e5e3462b99ebf753e07795f9a4d63.jpg",
-      "duration": "9:43",
-      "pubdate": 1797131962,
-      "play": 6354
+      "play": 947
     },
     {
       "bvid": "BV18ACvzgE5Z",
@@ -59,7 +59,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/d5e96576dad5fc55d3f9dc177b0cf40f646430a5.jpg",
       "duration": "13:11",
       "pubdate": 1796791597,
-      "play": 10625
+      "play": 10687
     }
   ]
 }
