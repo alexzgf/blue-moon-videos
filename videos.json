@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-16T05:09:09.359Z",
+  "generatedAt": "2026-12-16T15:59:44.157Z",
   "videos": [
+    {
+      "bvid": "BV1Z4mDzCE42",
+      "title": "孙继海曼城特别专访，与中国太阳走进曼城全新博物馆忆往昔蓝月光景🩵",
+      "author": "曼城足球俱乐部",
+      "creator": "official",
+      "pic": "https://i1.hdslb.com/bfs/archive/f85df40eb9c2d29273780234fc83268d4999729a.jpg",
+      "duration": "3:58",
+      "pubdate": 1797425388,
+      "play": 2904
+    },
+    {
+      "bvid": "BV1HvmmzrEQg",
+      "title": "顶奢看球！曼城主席包厢",
+      "author": "小糖姐姐呀",
+      "creator": "sugar",
+      "pic": "https://i1.hdslb.com/bfs/archive/c4b63b7ebff6efb31f97e5bf7e787b15699cee53.jpg",
+      "duration": "5:6",
+      "pubdate": 1797421249,
+      "play": 3963
+    },
     {
       "bvid": "BV1XummztEiP",
       "title": "城民饭点 | 曼城5-0布拉德福德城集锦：谢尔基一射三助，奥赖利、刘易斯、艾特-努里建功，塞梅尼奥造乌龙，我城5球大胜晋级四强！",
@@ -9,17 +29,17 @@
       "pic": "https://i0.hdslb.com/bfs/archive/41fde56e71c8f87775b65e80337ee1461a5a8169.jpg",
       "duration": "8:16",
       "pubdate": 1797392924,
-      "play": 3822
+      "play": 13443
     },
     {
-      "bvid": "BV1W6UNzcEfs",
-      "title": "全城最___！整活大师谢尔基最新力作！",
-      "author": "曼城足球俱乐部",
-      "creator": "official",
-      "pic": "https://i1.hdslb.com/bfs/archive/87f26360cbd9f7fb5a0a6a1c1c40e844b9d09df4.jpg",
-      "duration": "0:13",
-      "pubdate": 1797315775,
-      "play": 7113
+      "bvid": "BV1a7UGzFEBD",
+      "title": "【全场集锦】英联杯曼城5:0布拉德福德城",
+      "author": "缪可言Sean",
+      "creator": "miao",
+      "pic": "https://i0.hdslb.com/bfs/archive/c92ccafc6928518f8470ad806b0b06de5a24c1ca.jpg",
+      "duration": "4:49",
+      "pubdate": 1797380973,
+      "play": 1263
     },
     {
       "bvid": "BV1ohUPz7EXq",
@@ -29,7 +49,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/e9a369054037f7b42e8c7b252438e258d3686c4c.jpg",
       "duration": "5:53",
       "pubdate": 1797294642,
-      "play": 3463
+      "play": 3710
     },
     {
       "bvid": "BV1uFCyzPE1t",
@@ -39,27 +59,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/6910e5c6d0de0efc18ab98560924e771f689d439.jpg",
       "duration": "12:26",
       "pubdate": 1797160021,
-      "play": 6403
-    },
-    {
-      "bvid": "BV1haCkzYELR",
-      "title": "戏剧性！曼城主场3:3战平切尔西！",
-      "author": "缪可言Sean",
-      "creator": "miao",
-      "pic": "https://i2.hdslb.com/bfs/archive/5fb42f59a59b5ad2ed67d8f10b57f970efca8c03.jpg",
-      "duration": "6:44",
-      "pubdate": 1797138088,
-      "play": 947
-    },
-    {
-      "bvid": "BV18ACvzgE5Z",
-      "title": "巴萨vs曼城｜远征诺坎普坐牢实录｜哈兰德头球破门",
-      "author": "小糖姐姐呀",
-      "creator": "sugar",
-      "pic": "https://i1.hdslb.com/bfs/archive/d5e96576dad5fc55d3f9dc177b0cf40f646430a5.jpg",
-      "duration": "13:11",
-      "pubdate": 1796791597,
-      "play": 10687
+      "play": 6697
     }
   ]
 }
