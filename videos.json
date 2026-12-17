@@ -1,15 +1,25 @@
 {
-  "generatedAt": "2026-12-17T10:01:54.899Z",
+  "generatedAt": "2026-12-17T16:29:14.117Z",
   "videos": [
     {
-      "bvid": "BV1Z4mDzCE42",
-      "title": "孙继海曼城特别专访，与中国太阳走进曼城全新博物馆忆往昔蓝月光景🩵",
+      "bvid": "BV1d7Utz5Ekc",
+      "title": "曼城5-0布拉德福德！差不多就得了",
+      "author": "牛奶MiIk",
+      "creator": "milk",
+      "pic": "https://i2.hdslb.com/bfs/archive/2c753497a2f84b3673fc582016177bf638956a2f.jpg",
+      "duration": "7:2",
+      "pubdate": 1797522339,
+      "play": 526
+    },
+    {
+      "bvid": "BV1vDmSzMEXv",
+      "title": "球场变秀场，哈宝永远帅翻全场",
       "author": "曼城足球俱乐部",
       "creator": "official",
-      "pic": "https://i1.hdslb.com/bfs/archive/f85df40eb9c2d29273780234fc83268d4999729a.jpg",
-      "duration": "3:58",
-      "pubdate": 1797425388,
-      "play": 4845
+      "pic": "https://i0.hdslb.com/bfs/archive/80c969edeb189ae75532c4a705c2d8c87156c67e.jpg",
+      "duration": "0:14",
+      "pubdate": 1797428400,
+      "play": 23999
     },
     {
       "bvid": "BV1HvmmzrEQg",
@@ -19,7 +29,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/c4b63b7ebff6efb31f97e5bf7e787b15699cee53.jpg",
       "duration": "5:6",
       "pubdate": 1797421249,
-      "play": 5773
+      "play": 6291
     },
     {
       "bvid": "BV1XummztEiP",
@@ -29,7 +39,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/41fde56e71c8f87775b65e80337ee1461a5a8169.jpg",
       "duration": "8:16",
       "pubdate": 1797392924,
-      "play": 15634
+      "play": 16465
     },
     {
       "bvid": "BV1a7UGzFEBD",
@@ -39,7 +49,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/c92ccafc6928518f8470ad806b0b06de5a24c1ca.jpg",
       "duration": "4:49",
       "pubdate": 1797380973,
-      "play": 1302
+      "play": 1321
     },
     {
       "bvid": "BV1ohUPz7EXq",
@@ -49,7 +59,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/e9a369054037f7b42e8c7b252438e258d3686c4c.jpg",
       "duration": "5:53",
       "pubdate": 1797294642,
-      "play": 3897
+      "play": 3956
     },
     {
       "bvid": "BV1uFCyzPE1t",
@@ -59,7 +69,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/6910e5c6d0de0efc18ab98560924e771f689d439.jpg",
       "duration": "12:26",
       "pubdate": 1797160021,
-      "play": 7049
+      "play": 7100
     }
   ]
 }
