@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-20T01:23:43.599Z",
+  "generatedAt": "2026-12-20T06:55:29.790Z",
   "videos": [
+    {
+      "bvid": "BV1YYUpzfEZJ",
+      "title": "城民饭点 | 曼城2-1赫尔城集锦：哈兰德梅开二度，恩佐和格瓦献助攻，我城主场2-1战胜赫尔城！",
+      "author": "曼城足球俱乐部",
+      "creator": "official",
+      "pic": "https://i1.hdslb.com/bfs/archive/6aea4b589911ae90d26a0da32fe7d4747e4e06f7.jpg",
+      "duration": "9:0",
+      "pubdate": 1797737396,
+      "play": 5823
+    },
     {
       "bvid": "BV1h9UJzmEDA",
       "title": "曼城vs赫尔城｜哈兰德梅开二度｜多纳鲁马超巨失误｜布阿迪进球被吹｜VAR不判点球｜预言家上线押对比分",
@@ -9,7 +19,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/885c6119f86304a1c11a2656c4da0bad127220a7.jpg",
       "duration": "9:43",
       "pubdate": 1797727527,
-      "play": 859
+      "play": 3364
     },
     {
       "bvid": "BV14fU7ziEFp",
@@ -19,7 +29,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/dc858abc0fe492ba64ba4c7f369246aec845841d.jpg",
       "duration": "13:54",
       "pubdate": 1797717943,
-      "play": 23534
+      "play": 69187
     },
     {
       "bvid": "BV1KkUEzTELs",
@@ -29,17 +39,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/4e222fbe79ebe4da76c84b29da2cd710a29637f8.jpg",
       "duration": "2:4",
       "pubdate": 1797706311,
-      "play": 1348
-    },
-    {
-      "bvid": "BV1DzUezWE2W",
-      "title": "曼城中国特别节目《蓝月东方行》第3集·时间的绣韵，“秀”给你看！🎬",
-      "author": "曼城足球俱乐部",
-      "creator": "official",
-      "pic": "https://i2.hdslb.com/bfs/archive/03538311090e2d1ed7036e75b59380e1f9504a80.jpg",
-      "duration": "8:37",
-      "pubdate": 1797588543,
-      "play": 2451
+      "play": 2007
     },
     {
       "bvid": "BV1HvmmzrEQg",
@@ -49,7 +49,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/c4b63b7ebff6efb31f97e5bf7e787b15699cee53.jpg",
       "duration": "5:6",
       "pubdate": 1797421249,
-      "play": 7260
+      "play": 7334
     },
     {
       "bvid": "BV1XummztEiP",
@@ -59,7 +59,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/41fde56e71c8f87775b65e80337ee1461a5a8169.jpg",
       "duration": "8:16",
       "pubdate": 1797392924,
-      "play": 19079
+      "play": 19189
     },
     {
       "bvid": "BV1ohUPz7EXq",
@@ -69,7 +69,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/e9a369054037f7b42e8c7b252438e258d3686c4c.jpg",
       "duration": "5:53",
       "pubdate": 1797294642,
-      "play": 4286
+      "play": 4306
     }
   ]
 }
