@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-28T05:59:32.520Z",
+  "generatedAt": "2026-12-28T16:21:17.708Z",
   "videos": [
     {
-      "bvid": "BV1Ez2EzHEkx",
-      "title": "你也要竞争全世界最懂哈宝之人吗，塞梅尼奥",
+      "bvid": "BV1vN2EzyEBL",
+      "title": "🎯多库释放终结技——内切兜射远角！",
       "author": "曼城足球俱乐部",
       "creator": "official",
-      "pic": "https://i0.hdslb.com/bfs/archive/c0fff6b4326590f1b56706f6fec2892db75a2efa.jpg",
-      "duration": "0:15",
-      "pubdate": 1798430400,
-      "play": 3634
+      "pic": "https://i0.hdslb.com/bfs/archive/5822922d466e54cac5b231a954d123648eb328b1.jpg",
+      "duration": "0:24",
+      "pubdate": 1798441200,
+      "play": 3137
     },
     {
       "bvid": "BV1vP2EzLEDS",
@@ -19,7 +19,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/6c475f0a6aba424e58bc32581751eeefb49b282f.jpg",
       "duration": "8:23",
       "pubdate": 1798382518,
-      "play": 2071
+      "play": 2510
     },
     {
       "bvid": "BV16D2LzjEM8",
@@ -29,7 +29,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/33c3f2ba06735d897ff9ff93435caff919c572c5.jpg",
       "duration": "8:53",
       "pubdate": 1798344000,
-      "play": 7599
+      "play": 8092
     },
     {
       "bvid": "BV1h9UJzmEDA",
@@ -39,27 +39,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/885c6119f86304a1c11a2656c4da0bad127220a7.jpg",
       "duration": "9:43",
       "pubdate": 1797727527,
-      "play": 6091
-    },
-    {
-      "bvid": "BV1NZLt6wEJV",
-      "title": "曼城26-27赛季球衣上身！你打多少分！？",
-      "author": "缪可言Sean",
-      "creator": "miao",
-      "pic": "https://i0.hdslb.com/bfs/archive/cf1ca67a1b7eaa56d598d373e9d8470b00694294.jpg",
-      "duration": "1:20",
-      "pubdate": 1779364071,
-      "play": 6181
-    },
-    {
-      "bvid": "BV1ZWfpB3Ez1",
-      "title": "曼城球员开的最多的车居然是……",
-      "author": "缪可言Sean",
-      "creator": "miao",
-      "pic": "https://i0.hdslb.com/bfs/archive/2fc3475f35452672ce7dfa70fa3fe394c5f4ee52.jpg",
-      "duration": "0:59",
-      "pubdate": 1771975059,
-      "play": 20674
+      "play": 6123
     },
     {
       "bvid": "BV1f71ZY1E3a",
@@ -69,7 +49,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/b7b9055fc5e4826b23a4019fbbe3f68589979e70.jpg",
       "duration": "8:24",
       "pubdate": 1728169678,
-      "play": 32539
+      "play": 32541
     }
   ]
 }
