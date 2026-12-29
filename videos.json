@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-29T07:44:07.539Z",
+  "generatedAt": "2026-12-29T16:00:03.211Z",
   "videos": [
+    {
+      "bvid": "BV1Ez2EzHEkx",
+      "title": "你也要竞争全世界最懂哈宝之人吗，塞梅尼奥",
+      "author": "曼城足球俱乐部",
+      "creator": "official",
+      "pic": "https://i0.hdslb.com/bfs/archive/c0fff6b4326590f1b56706f6fec2892db75a2efa.jpg",
+      "duration": "0:15",
+      "pubdate": 1798430400,
+      "play": 13729
+    },
     {
       "bvid": "BV1vP2EzLEDS",
       "title": "曼城2-1险胜纽卡！马就能又失前蹄的？",
@@ -9,7 +19,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/6c475f0a6aba424e58bc32581751eeefb49b282f.jpg",
       "duration": "8:23",
       "pubdate": 1798382518,
-      "play": 2740
+      "play": 2904
     },
     {
       "bvid": "BV16D2LzjEM8",
@@ -19,17 +29,7 @@
       "pic": "https://i1.hdslb.com/bfs/archive/33c3f2ba06735d897ff9ff93435caff919c572c5.jpg",
       "duration": "8:53",
       "pubdate": 1798344000,
-      "play": 8339
-    },
-    {
-      "bvid": "BV1t8Suz7E3v",
-      "title": "INSIDE CITY 531 | 城市足球学院惊现圣诞老人，训练场上演激烈“枪战”；圣诞气氛愈发浓烈，曼城公益将温暖带给社区中的男女老少",
-      "author": "曼城足球俱乐部",
-      "creator": "official",
-      "pic": "https://i0.hdslb.com/bfs/archive/337fa4ed65018dc542832e2bca03d297bd787c34.jpg",
-      "duration": "20:55",
-      "pubdate": 1798203981,
-      "play": 6202
+      "play": 8528
     },
     {
       "bvid": "BV16WUszCEbx",
@@ -39,7 +39,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/2b10a45d8a7045aa00dc26df1c79f672a105c564.jpg",
       "duration": "7:37",
       "pubdate": 1797780704,
-      "play": 3944
+      "play": 3954
     },
     {
       "bvid": "BV1h9UJzmEDA",
@@ -49,7 +49,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/885c6119f86304a1c11a2656c4da0bad127220a7.jpg",
       "duration": "9:43",
       "pubdate": 1797727527,
-      "play": 6138
+      "play": 6156
     },
     {
       "bvid": "BV1f71ZY1E3a",
@@ -59,7 +59,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/b7b9055fc5e4826b23a4019fbbe3f68589979e70.jpg",
       "duration": "8:24",
       "pubdate": 1728169678,
-      "play": 32543
+      "play": 32545
     }
   ]
 }
