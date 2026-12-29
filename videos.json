@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-29T00:42:54.819Z",
+  "generatedAt": "2026-12-29T07:44:07.539Z",
   "videos": [
-    {
-      "bvid": "BV1vN2EzyEBL",
-      "title": "🎯多库释放终结技——内切兜射远角！",
-      "author": "曼城足球俱乐部",
-      "creator": "official",
-      "pic": "https://i0.hdslb.com/bfs/archive/5822922d466e54cac5b231a954d123648eb328b1.jpg",
-      "duration": "0:24",
-      "pubdate": 1798441200,
-      "play": 3312
-    },
     {
       "bvid": "BV1vP2EzLEDS",
       "title": "曼城2-1险胜纽卡！马就能又失前蹄的？",
@@ -19,7 +9,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/6c475f0a6aba424e58bc32581751eeefb49b282f.jpg",
       "duration": "8:23",
       "pubdate": 1798382518,
-      "play": 2603
+      "play": 2740
     },
     {
       "bvid": "BV16D2LzjEM8",
@@ -29,7 +19,17 @@
       "pic": "https://i1.hdslb.com/bfs/archive/33c3f2ba06735d897ff9ff93435caff919c572c5.jpg",
       "duration": "8:53",
       "pubdate": 1798344000,
-      "play": 8164
+      "play": 8339
+    },
+    {
+      "bvid": "BV1t8Suz7E3v",
+      "title": "INSIDE CITY 531 | 城市足球学院惊现圣诞老人，训练场上演激烈“枪战”；圣诞气氛愈发浓烈，曼城公益将温暖带给社区中的男女老少",
+      "author": "曼城足球俱乐部",
+      "creator": "official",
+      "pic": "https://i0.hdslb.com/bfs/archive/337fa4ed65018dc542832e2bca03d297bd787c34.jpg",
+      "duration": "20:55",
+      "pubdate": 1798203981,
+      "play": 6202
     },
     {
       "bvid": "BV16WUszCEbx",
@@ -39,37 +39,17 @@
       "pic": "https://i2.hdslb.com/bfs/archive/2b10a45d8a7045aa00dc26df1c79f672a105c564.jpg",
       "duration": "7:37",
       "pubdate": 1797780704,
-      "play": 3936
+      "play": 3944
     },
     {
-      "bvid": "BV18ACvzgE5Z",
-      "title": "巴萨vs曼城｜远征诺坎普坐牢实录｜哈兰德头球破门",
+      "bvid": "BV1h9UJzmEDA",
+      "title": "曼城vs赫尔城｜哈兰德梅开二度｜多纳鲁马超巨失误｜布阿迪进球被吹｜VAR不判点球｜预言家上线押对比分",
       "author": "小糖姐姐呀",
       "creator": "sugar",
-      "pic": "https://i1.hdslb.com/bfs/archive/d5e96576dad5fc55d3f9dc177b0cf40f646430a5.jpg",
-      "duration": "13:11",
-      "pubdate": 1796791597,
-      "play": 11636
-    },
-    {
-      "bvid": "BV1EBCazUEaa",
-      "title": "曼城客场1:2巴萨，战术体系输得彻底…",
-      "author": "缪可言Sean",
-      "creator": "miao",
-      "pic": "https://i1.hdslb.com/bfs/archive/b615cb57db41e21712228b944e0e1a0fb29cc9b5.jpg",
-      "duration": "4:35",
-      "pubdate": 1796777534,
-      "play": 3751
-    },
-    {
-      "bvid": "BV1fXr9YhE18",
-      "title": "一起成为Citizen！手把手教你成为曼城官方会员、购买曼城主场门票！",
-      "author": "缪可言Sean",
-      "creator": "miao",
-      "pic": "https://i0.hdslb.com/bfs/archive/956b33371e4a50f9c4f478f9aad42bd39978dc63.jpg",
-      "duration": "3:46",
-      "pubdate": 1736287880,
-      "play": 5694
+      "pic": "https://i0.hdslb.com/bfs/archive/885c6119f86304a1c11a2656c4da0bad127220a7.jpg",
+      "duration": "9:43",
+      "pubdate": 1797727527,
+      "play": 6138
     },
     {
       "bvid": "BV1f71ZY1E3a",
@@ -79,7 +59,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/b7b9055fc5e4826b23a4019fbbe3f68589979e70.jpg",
       "duration": "8:24",
       "pubdate": 1728169678,
-      "play": 32542
+      "play": 32543
     }
   ]
 }
