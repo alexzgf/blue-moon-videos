@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-30T02:43:48.673Z",
+  "generatedAt": "2026-12-30T09:58:20.238Z",
   "videos": [
     {
-      "bvid": "BV1Ez2EzHEkx",
-      "title": "你也要竞争全世界最懂哈宝之人吗，塞梅尼奥",
+      "bvid": "BV1rG26zJEWe",
+      "title": "【比赛集锦】英超第18轮，曼城客场0-0战平埃弗顿",
       "author": "曼城足球俱乐部",
       "creator": "official",
-      "pic": "https://i0.hdslb.com/bfs/archive/c0fff6b4326590f1b56706f6fec2892db75a2efa.jpg",
-      "duration": "0:15",
-      "pubdate": 1798430400,
-      "play": 14609
+      "pic": "https://i0.hdslb.com/bfs/archive/6c1811b5297197cd3ce8290b1b9a2c406fd1b742.jpg",
+      "duration": "8:21",
+      "pubdate": 1798601625,
+      "play": 3938
     },
     {
       "bvid": "BV1vP2EzLEDS",
@@ -19,17 +19,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/6c475f0a6aba424e58bc32581751eeefb49b282f.jpg",
       "duration": "8:23",
       "pubdate": 1798382518,
-      "play": 2951
-    },
-    {
-      "bvid": "BV16D2LzjEM8",
-      "title": "城民饭点 | 曼城客场2-1纽卡斯尔联集锦：哈宝传射，多库破门，我城重回连胜节奏！",
-      "author": "曼城足球俱乐部",
-      "creator": "official",
-      "pic": "https://i1.hdslb.com/bfs/archive/33c3f2ba06735d897ff9ff93435caff919c572c5.jpg",
-      "duration": "8:53",
-      "pubdate": 1798344000,
-      "play": 8596
+      "play": 2998
     },
     {
       "bvid": "BV16WUszCEbx",
@@ -39,7 +29,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/2b10a45d8a7045aa00dc26df1c79f672a105c564.jpg",
       "duration": "7:37",
       "pubdate": 1797780704,
-      "play": 3956
+      "play": 3960
     },
     {
       "bvid": "BV1h9UJzmEDA",
@@ -49,7 +39,27 @@
       "pic": "https://i0.hdslb.com/bfs/archive/885c6119f86304a1c11a2656c4da0bad127220a7.jpg",
       "duration": "9:43",
       "pubdate": 1797727527,
-      "play": 6163
+      "play": 6171
+    },
+    {
+      "bvid": "BV1ohUPz7EXq",
+      "title": "曼城后防线动向：鲁本迪亚斯处境微妙",
+      "author": "缪可言Sean",
+      "creator": "miao",
+      "pic": "https://i0.hdslb.com/bfs/archive/e9a369054037f7b42e8c7b252438e258d3686c4c.jpg",
+      "duration": "5:53",
+      "pubdate": 1797294642,
+      "play": 5939
+    },
+    {
+      "bvid": "BV1JuWA6TEq3",
+      "title": "对手的逼抢要来了！怎么办，多纳鲁马！",
+      "author": "曼城足球俱乐部",
+      "creator": "official",
+      "pic": "https://i1.hdslb.com/bfs/archive/6dc5dda1fdea6f9de4f71eca1b5d0303f9f6e964.jpg",
+      "duration": "0:9",
+      "pubdate": 1791874718,
+      "play": 27946
     },
     {
       "bvid": "BV1fXr9YhE18",
@@ -69,7 +79,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/b7b9055fc5e4826b23a4019fbbe3f68589979e70.jpg",
       "duration": "8:24",
       "pubdate": 1728169678,
-      "play": 32545
+      "play": 32546
     }
   ]
 }
