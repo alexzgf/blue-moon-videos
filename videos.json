@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2027-01-02T16:37:50.946Z",
+  "generatedAt": "2027-01-02T21:13:19.119Z",
   "videos": [
+    {
+      "bvid": "BV1QFmTzGExC",
+      "title": "回望来时路，尽是破门时，我城男足2026全进球为你奉上！",
+      "author": "曼城足球俱乐部",
+      "creator": "official",
+      "pic": "https://i0.hdslb.com/bfs/archive/ec69344053dbb6521f12c7fcb04635de02621d1f.jpg",
+      "duration": "67:55",
+      "pubdate": 1798862366,
+      "play": 2998
+    },
     {
       "bvid": "BV1dJ24zTEYF",
       "title": "曼城0-0埃弗顿！马雷斯卡非蠢既坏！",
@@ -9,7 +19,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/6a238baf8b47e5873d80ef6557a1d0bd2dac49ea.jpg",
       "duration": "7:30",
       "pubdate": 1798726633,
-      "play": 4241
+      "play": 4294
     },
     {
       "bvid": "BV16v2Dz5EnW",
@@ -19,7 +29,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/0a585ee5698261b4deb49f649aeff433f7b90ce2.jpg",
       "duration": "3:1",
       "pubdate": 1798689170,
-      "play": 1204
+      "play": 1208
     },
     {
       "bvid": "BV1cz2CzbEDp",
@@ -39,7 +49,7 @@
       "pic": "https://i2.hdslb.com/bfs/archive/6c475f0a6aba424e58bc32581751eeefb49b282f.jpg",
       "duration": "8:23",
       "pubdate": 1798382518,
-      "play": 3199
+      "play": 3203
     },
     {
       "bvid": "BV1h9UJzmEDA",
@@ -49,7 +59,7 @@
       "pic": "https://i0.hdslb.com/bfs/archive/885c6119f86304a1c11a2656c4da0bad127220a7.jpg",
       "duration": "9:43",
       "pubdate": 1797727527,
-      "play": 6231
+      "play": 6233
     },
     {
       "bvid": "BV1f71ZY1E3a",
@@ -60,26 +70,6 @@
       "duration": "8:24",
       "pubdate": 1728169678,
       "play": 32552
-    },
-    {
-      "bvid": "BV1pQsDeqEYx",
-      "title": "42分06秒，带你回顾哈兰德曼城全百球！",
-      "author": "曼城足球俱乐部",
-      "creator": "official",
-      "pic": "https://i1.hdslb.com/bfs/archive/805f5829b7a5d33238c565a13ea4641ba9d872a6.jpg",
-      "duration": "42:7",
-      "pubdate": 1727098520,
-      "play": 440318
-    },
-    {
-      "bvid": "BV1JK411z7Sj",
-      "title": "队友不在家，哈宝在干啥？",
-      "author": "曼城足球俱乐部",
-      "creator": "official",
-      "pic": "https://i2.hdslb.com/bfs/archive/8353049ea476144f113d8a83a10191bb705eba84.jpg",
-      "duration": "1:11",
-      "pubdate": 1671436800,
-      "play": 1078231
     }
   ]
 }
